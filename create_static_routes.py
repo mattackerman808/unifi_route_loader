@@ -280,12 +280,11 @@ class UniFiController:
             payload = {
                 "type": "static-route",
                 "name": name,
-                "static-route_network": network_addr,
+                "static-route_network": network,
                 "static-route_type": "nexthop-route",
                 "static-route_nexthop": nexthop,
                 "static-route_distance": distance,
                 "enabled": enabled,
-                "pfSense_netmask": netmask
             }
             route_via = f"nexthop {nexthop}"
 
